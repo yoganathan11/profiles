@@ -62,8 +62,8 @@
           >
             <div class="profile-avatar-wrap mb-6">
               <v-img
-                lazy-src="../assets/Yoganathan PP.png"
-                src="../assets/Yoganathan PP.png"
+                lazy-src="../assets/Yoganathan PP.jpg"
+                src="../assets/Yoganathan PP.jpg"
                 alt="Yoganathan M profile photo"
                 width="160"
                 height="160"
@@ -113,8 +113,8 @@
               <v-col cols="auto" class="mr-6">
                 <div class="profile-avatar-wrap">
                   <v-img
-                    lazy-src="../assets/Yoganathan PP.png"
-                    src="../assets/Yoganathan PP.png"
+                    lazy-src="../assets/Yoganathan PP.jpg"
+                    src="../assets/Yoganathan PP.jpg"
                     alt="Yoganathan M profile photo"
                     width="110"
                     height="110"
@@ -163,8 +163,8 @@
             <div class="d-flex flex-column align-center mb-5">
               <div class="profile-avatar-wrap mb-4">
                 <v-img
-                  lazy-src="../assets/Yoganathan PP.png"
-                  src="../assets/Yoganathan PP.png"
+                  lazy-src="../assets/Yoganathan PP.jpg"
+                  src="../assets/Yoganathan PP.jpg"
                   alt="Yoganathan M profile photo"
                   width="100"
                   height="100"
